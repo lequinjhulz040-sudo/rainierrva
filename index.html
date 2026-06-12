@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>BarangayFix</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<!-- DESKTOP -->
+
+<div class="desktop-container">
+
+    <!-- HEADER -->
+
+    <header class="top-header">
+
+        <div class="logo-section">
+
+            <div class="logo-circle">
+                <i class="fa-solid fa-house"></i>
+            </div>
+
+            <div class="logo-text">
+                <h2>Barangay<span>Fix</span></h2>
+                <p>Report. Track. Earn.</p>
+            </div>
+
+        </div>
+
+        <div class="header-menu">
+
+            <button class="menu-btn active">
+                <i class="fa-regular fa-chart-bar"></i>
+                Dashboard
+            </button>
+
+            <button class="menu-btn">
+                <i class="fa-regular fa-file-lines"></i>
+                My Reports
+            </button>
+
+            <button class="menu-btn">
+                <i class="fa-solid fa-gift"></i>
+                Rewards
+            </button>
+
+            <button class="menu-btn">
+                <i class="fa-regular fa-bell"></i>
+                Notifications
+            </button>
+
+        </div>
+
+        <div class="profile-box">
+
+            <img src="https://i.pravatar.cc/40" alt="profile">
+
+            <div>
+                <h4>Rainer Quiloan</h4>
+                <p>Resident</p>
+            </div>
+
+            <i class="fa-solid fa-chevron-down"></i>
+
+        </div>
+
+    </header>
+
+    <!-- MAIN -->
+
+    <div class="main-layout">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <button class="side-btn active">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </button>
+
+            <button class="side-btn">
+                <i class="fa-regular fa-file-lines"></i>
+                Report an Issue
+            </button>
+
+            <button class="side-btn">
+                <i class="fa-regular fa-folder"></i>
+                My Reports
+            </button>
+
+            <button class="side-btn">
+                <i class="fa-solid fa-gift"></i>
+                Rewards
+            </button>
+
+            <button class="side-btn">
+                <i class="fa-regular fa-circle-question"></i>
+                How It Works
+            </button>
+
+            <button class="side-btn">
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </button>
+
+            <button class="side-btn">
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                Log Out
+            </button>
+
+            <!-- REPORT CARD -->
+
+            <div class="earn-card">
+
+                <h3>Report and Earn!</h3>
+
+                <p>
+                    Report issue, help
+                    your community, and
+                    earn points to redeem
+                    cash rewards.
+                </p>
+
+                <div class="earn-image">
+                    <i class="fa-solid fa-coins"></i>
+                    <i class="fa-solid fa-wallet"></i>
+                </div>
+
+                <button>Learn More</button>
+
+            </div>
+
+        </aside>
+
+        <!-- CONTENT -->
+
+        <section class="content">
+
+            <!-- HERO -->
+
+            <div class="hero-card">
+
+                <div class="hero-left">
+
+                    <h1>
+                        Report Issues,<br>
+                        Improve Our Community,<br>
+                        <span>Earn Rewards!</span>
+                    </h1>
+
+                    <p>
+                        Submit reports, earn points,
+                        and redeem exciting cash rewards.
+                    </p>
+
+                </div>
+
+                <div class="hero-right">
+
+                    <div class="hero-step">
+
+                        <div class="circle blue">
+                            <i class="fa-solid fa-camera"></i>
+                        </div>
+
+                        <h4>1.Report</h4>
+
+                        <p>
+                            Take a photo and
+                            submit an issue
+                        </p>
+
+                    </div>
+
+                    <div class="arrow">→</div>
+
+                    <div class="hero-step">
+
+                        <div class="circle green">
+                            <i class="fa-solid fa-shield-heart"></i>
+                        </div>
+
+                        <h4>2.Verified</h4>
+
+                        <p>
+                            We verify your
+                            report
+                        </p>
+
+                    </div>
+
+                    <div class="arrow">→</div>
+
+                    <div class="hero-step">
+
+                        <div class="circle yellow">
+                            <i class="fa-solid fa-sun"></i>
+                        </div>
+
+                        <h4>3.Earn Points</h4>
+
+                        <p>
+                            Earn points when
+                            issues are resolved
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- CONTENT GRID -->
+
+            <div class="dashboard-grid">
+
+                <!-- REPORT FORM -->
+
+                <div class="report-card">
+
+                    <h3>Report an Issue</h3>
+
+                    <label>1.Upload Photo</label>
+
+                    <div class="upload-box">
+
+                        <i class="fa-solid fa-camera"></i>
+
+                        <p>Click photo or drag here</p>
+
+                    </div>
+
+                    <label>2.Category</label>
+
+                    <select>
+                        <option>Select category</option>
+                    </select>
+
+                    <label>3.Description (optional)</label>
+
+                    <textarea
+                    placeholder="Provide more details...">
+                    </textarea>
+
+                    <button class="submit-btn">
+                        <i class="fa-regular fa-paper-plane"></i>
+                        Submit Report
+                    </button>
+
+                </div>
+
+                <!-- RECENT REPORTS -->
+
+                <div class="recent-card">
+
+                    <div class="card-header">
+
+                        <h3>Recent Reports</h3>
+
+                        <a href="#">View All</a>
+
+                    </div>
+
+                    <div class="report-item">
+
+                        <img src="https://picsum.photos/80?1">
+
+                        <div class="report-info">
+
+                            <h4>Busted Streetlight</h4>
+
+                            <p>San Vicente St.</p>
+
+                            <small>May 20, 2026</small>
+
+                        </div>
+
+                        <span class="status pending">
+                            PENDING
+                        </span>
+
+                        <span class="pts">+20 pts</span>
+
+                    </div>
+
+                    <div class="report-item">
+
+                        <img src="https://picsum.photos/80?2">
+
+                        <div class="report-info">
+
+                            <h4>Blocked Drainage</h4>
+
+                            <p>Libertad St.</p>
+
+                            <small>Feb 16, 2026</small>
+
+                        </div>
+
+                        <span class="status progress">
+                            IN PROGRESS
+                        </span>
+
+                        <span class="pts">+30 pts</span>
+
+                    </div>
+
+                    <div class="report-item">
+
+                        <img src="https://picsum.photos/80?3">
+
+                        <div class="report-info">
+
+                            <h4>Stray animals</h4>
+
+                            <p>Pelaez St.</p>
+
+                            <small>June 1, 2025</small>
+
+                        </div>
+
+                        <span class="status resolved">
+                            RESOLVED
+                        </span>
+
+                        <span class="pts">+40 pts</span>
+
+                    </div>
+
+                </div>
+
+                <!-- RIGHT COLUMN -->
+
+                <div class="right-column">
+
+                    <div class="points-card">
+
+                        <div>
+
+                            <h4>My Points</h4>
+
+                            <h1>250</h1>
+
+                            <span>Points</span>
+
+                            <p>
+                                Keep reporting and
+                                earning!
+                            </p>
+
+                        </div>
+
+                        <div class="money-icon">
+                            <i class="fa-solid fa-money-bill-wave"></i>
+                        </div>
+
+                    </div>
+
+                    <div class="history-btn">
+                        View history
+                    </div>
+
+                    <div class="rewards-card">
+
+                        <div class="card-header">
+
+                            <h3>Redeem Rewards</h3>
+
+                            <a href="#">View all</a>
+
+                        </div>
+
+                        <div class="reward-item">
+                            <i class="fa-brands fa-google"></i>
+                            <span>₱10 GCash</span>
+                            <b>100 pts</b>
+                        </div>
+
+                        <div class="reward-item">
+                            <i class="fa-brands fa-google"></i>
+                            <span>₱50 GCash</span>
+                            <b>500 pts</b>
+                        </div>
+
+                        <div class="reward-item">
+                            <i class="fa-brands fa-google"></i>
+                            <span>₱100 GCash</span>
+                            <b>1,000 pts</b>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- HOW TO EARN -->
+
+            <div class="earn-points">
+
+                <h3>How to Earn Points</h3>
+
+                <div class="earn-row">
+
+                    <div class="earn-item">
+                        <i class="fa-solid fa-camera"></i>
+                        <span>Submit a report</span>
+                        <b>+10 pts</b>
+                    </div>
+
+                    <div class="earn-item">
+                        <i class="fa-solid fa-shield-heart"></i>
+                        <span>Verified by staff</span>
+                        <b>+20 pts</b>
+                    </div>
+
+                    <div class="earn-item">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Issue Resolved</span>
+                        <b>+20 pts</b>
+                    </div>
+
+                    <div class="earn-item">
+                        <i class="fa-regular fa-thumbs-up"></i>
+                        <span>Upvote from neighbors</span>
+                        <b>+1 per upvote</b>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <footer>
+        © 2026 BarangayFix. All rights reserved.
+        Privacy Policy
+        Terms of Service
+    </footer>
+
+</div>
+
+<!-- MOBILE VERSION -->
+
+<div class="mobile-container">
+
+    <div class="mobile-top">
+
+        <i class="fa-solid fa-bars"></i>
+
+        <div class="mobile-logo">
+
+            <div class="logo-circle">
+                <i class="fa-solid fa-house"></i>
+            </div>
+
+            <h3>Barangay<span>Fix</span></h3>
+
+        </div>
+
+        <i class="fa-regular fa-bell"></i>
+
+    </div>
+
+    <div class="mobile-hero">
+
+        <h2>
+            Report Issues,<br>
+            <span>Earn Rewards!</span>
+        </h2>
+
+        <div class="mobile-steps">
+
+            <div>📷<p>1.Report</p></div>
+            <div>➜</div>
+            <div>🛡️<p>2.Verified</p></div>
+            <div>➜</div>
+            <div>☀️<p>3.Earn Points</p></div>
+
+        </div>
+
+    </div>
+
+    <div class="mobile-points-card">
+
+        <div>
+
+            <h4>My Points</h4>
+
+            <h1>250</h1>
+
+            <span>Points</span>
+
+            <p>
+                Keep reporting and earning!
+            </p>
+
+        </div>
+
+        <i class="fa-solid fa-money-bill-wave"></i>
+
+    </div>
+
+    <button class="mobile-report-btn">
+        <i class="fa-solid fa-camera"></i>
+        Report an Issue
+    </button>
+
+    <div class="mobile-reports">
+
+        <h3>Recent Reports</h3>
+
+        <div class="mobile-report-item">
+            <img src="https://picsum.photos/60?1">
+            <div>
+                <h4>Busted Streetlight</h4>
+                <small>May 20, 2026</small>
+            </div>
+        </div>
+
+        <div class="mobile-report-item">
+            <img src="https://picsum.photos/60?2">
+            <div>
+                <h4>Blocked Drainage</h4>
+                <small>Feb 16, 2026</small>
+            </div>
+        </div>
+
+        <div class="mobile-report-item">
+            <img src="https://picsum.photos/60?3">
+            <div>
+                <h4>Stray animals</h4>
+                <small>June 1, 2025</small>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="mobile-nav">
+
+        <div>
+            <i class="fa-solid fa-house"></i>
+            <span>Home</span>
+        </div>
+
+        <div>
+            <i class="fa-regular fa-file-lines"></i>
+            <span>Reports</span>
+        </div>
+
+        <div>
+            <i class="fa-solid fa-shield-heart"></i>
+            <span>Rewards</span>
+        </div>
+
+        <div>
+            <i class="fa-solid fa-user"></i>
+            <span>Profile</span>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
